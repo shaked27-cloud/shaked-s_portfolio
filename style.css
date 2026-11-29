@@ -1,0 +1,95 @@
+/* ---- Look & feel: change colors and font here ---- */
+:root {
+  --bg: #121214;
+  --surface: #1c1c20;
+  --text: #ececf0;
+  --muted: #9a9aa6;
+  --accent: #ffb347;
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --max: 1100px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  line-height: 1.55;
+}
+
+.wrap {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+a { color: var(--accent); }
+
+/* Header */
+.site-header { padding: 16px 0; }
+.header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+h1 { margin: 0; font-size: 1.5rem; line-height: 1.2; }
+.role { margin: 0; color: var(--muted); font-size: 0.95rem; }
+nav a { margin-right: 16px; text-decoration: none; }
+nav a:last-child { margin-right: 0; }
+
+/* Featured video: full width on phone, ~2/3 on desktop */
+.video-frame {
+  width: 100%;
+  margin: 0 auto;
+  aspect-ratio: 16 / 9;
+  background: #000;
+}
+.video-frame iframe,
+.video-frame video,
+.video-placeholder {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+.video-placeholder {
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+  background: var(--surface);
+}
+
+.featured-text { padding-top: 16px; padding-bottom: 8px; }
+.featured h2 { margin: 0 0 4px; font-size: 1.4rem; }
+.tag { color: var(--accent); font-size: 0.9rem; margin: 0 0 8px; }
+.tools { color: var(--muted); font-size: 0.9rem; }
+
+/* Sections */
+section.wrap { padding-top: 32px; padding-bottom: 8px; }
+h2 { font-size: 1.25rem; }
+.muted { color: var(--muted); }
+
+.cards {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: 1fr;
+}
+
+.site-footer {
+  margin-top: 48px;
+  padding: 24px 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+  border-top: 1px solid var(--surface);
+}
+
+@media (min-width: 800px) {
+  h1 { font-size: 1.9rem; }
+  .video-frame { width: 66%; max-width: 900px; }
+  .featured-text { max-width: 66%; margin: 0 auto; }
+  .cards { grid-template-columns: repeat(3, 1fr); }
+}
