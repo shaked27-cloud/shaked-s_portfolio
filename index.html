@@ -49,12 +49,40 @@
       </div>
     </section>
 
-    <!-- MORE WORK: hidden until Projects 1–3 / clips are filled in docs/my-content.md.
-         Remove the "hidden" attribute when there is real content. -->
-    <section id="more-work" class="wrap" hidden>
+    <!-- MORE WORK: short clips and drawings. Videos load only when played (preload="none"). -->
+    <section id="more-work" class="wrap">
       <h2>More work</h2>
       <div class="cards">
-        <!-- one <article class="card"> per project -->
+        <figure class="card">
+          <video controls playsinline preload="none" poster="images/lip-sync-test-poster.jpg">
+            <source src="videos/lip-sync-test.mp4" type="video/mp4">
+          </video>
+          <figcaption>Lip-sync test</figcaption>
+        </figure>
+        <figure class="card">
+          <video controls playsinline preload="none" poster="images/shawarma-poster.jpg">
+            <source src="videos/shawarma.mp4" type="video/mp4">
+          </video>
+          <figcaption>Shawarma</figcaption>
+        </figure>
+        <figure class="card">
+          <video controls playsinline preload="none" poster="images/dialogue-test-poster.jpg">
+            <source src="videos/dialogue-test.mp4" type="video/mp4">
+          </video>
+          <figcaption>Dialogue test</figcaption>
+        </figure>
+      </div>
+
+      <h2>Character design</h2>
+      <div class="cards two">
+        <figure class="card">
+          <img src="images/character-lineup.jpg" alt="Lineup of five cartoon characters" loading="lazy" width="1600" height="902">
+          <figcaption>Character lineup</figcaption>
+        </figure>
+        <figure class="card">
+          <img src="images/face-sketches.jpg" alt="Pencil sketches of character heads" loading="lazy" width="1600" height="1200">
+          <figcaption>Head sketches</figcaption>
+        </figure>
       </div>
     </section>
 
