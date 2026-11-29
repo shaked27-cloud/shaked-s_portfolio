@@ -28,12 +28,14 @@
     <!-- FEATURED PIECE -->
     <section id="work" class="featured">
       <div class="video-frame">
-        <!-- VIDEO GOES HERE once the host is chosen and the music is swapped.
-             YouTube embed example (replace VIDEO_ID):
-             <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Puss in Boots – The Shrocks (fan animation)" loading="lazy" allowfullscreen></iframe> -->
-        <div class="video-placeholder">
-          <span>Video coming soon</span>
-        </div>
+        <!-- Click-to-load YouTube player: script.js swaps this button for the real player on click.
+             To change the video, replace the ID zZpRrdifhgg in data-video-id and in the image address. -->
+        <button class="video-poster" type="button" data-video-id="zZpRrdifhgg"
+                aria-label="Play Puss in Boots – The Shrocks (fan animation)"
+                style="background-image:url('https://i.ytimg.com/vi/zZpRrdifhgg/hqdefault.jpg')">
+          <span class="play-icon" aria-hidden="true"></span>
+        </button>
+        <noscript><a href="https://youtu.be/zZpRrdifhgg">Watch on YouTube</a></noscript>
       </div>
       <div class="wrap featured-text">
         <h2>Puss in Boots – The Shrocks</h2>
@@ -75,5 +77,6 @@
     </div>
   </footer>
 
+  <script src="script.js" defer></script>
 </body>
 </html>
