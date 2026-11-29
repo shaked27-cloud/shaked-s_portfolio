@@ -9,7 +9,7 @@ How to fill this in:
 -->
 
 ## About me
-- Name: Shaked [LAST NAME]. Brand: Luka Studio. My personal name is the main heading; "Luka Studio" appears smaller, as a secondary brand (e.g. logo or footer). Recruiters must see clearly that this is one person, not a company.
+- Name: Shaked Farkash. Brand: Luka Studio. My personal name is the main heading; "Luka Studio" appears smaller, as a secondary brand (e.g. logo or footer). Recruiters must see clearly that this is one person, not a company.
 - Location: Israel. Relocation: undecided, so don't mention relocation on the site.
 - School and program: Sapir College, Animation. I'm a current student. Don't show a graduation year, but don't present me as a graduate either.
 - Animation experience so far: School projects only (no internships or studio work yet). Don't imply professional experience.
