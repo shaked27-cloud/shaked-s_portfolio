@@ -89,6 +89,7 @@ nav a:last-child { margin-right: 0; }
 .featured h2 { margin: 0 0 4px; font-size: 1.4rem; }
 .tag { color: var(--accent); font-size: 0.9rem; margin: 0 0 8px; }
 .tools { color: var(--muted); font-size: 0.9rem; }
+.watch-link { font-size: 0.85rem; margin: 0 0 8px; }
 
 /* Sections */
 section.wrap { padding-top: 32px; padding-bottom: 8px; }
