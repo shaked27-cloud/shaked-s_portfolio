@@ -38,29 +38,62 @@
     </nav>
   </header>
 
-  <main class="home">
-    <div class="wrap">
-      <section class="sheet">
-        <h1 class="display" aria-label="Shaked Farkash"><span class="line" aria-hidden="true"><span class="l" style="--r:2deg;--y:5px">S</span><span class="l" style="--r:2deg;--y:3px">H</span><span class="l" style="--r:4deg;--y:5px">A</span><span class="l" style="--r:-3deg;--y:-2px">K</span><span class="l" style="--r:4deg;--y:3px">E</span><span class="l" style="--r:6deg;--y:5px">D</span></span><span class="line" aria-hidden="true"><span class="l" style="--r:-3deg;--y:-5px">F</span><span class="l" style="--r:2deg;--y:0px">A</span><span class="l" style="--r:-3deg;--y:-5px">R</span><span class="l" style="--r:4deg;--y:-5px">K</span><span class="l" style="--r:4deg;--y:3px">A</span><span class="l" style="--r:2deg;--y:5px">S</span><span class="l" style="--r:6deg;--y:-2px">H</span></span></h1>
-        <p class="role">2D ANIMATOR</p>
-        <div class="rule"></div>
-        <div class="about">
+  <main class="landing">
+
+    <!-- Banner with title card -->
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="title-card">
+          <h1 class="display" aria-label="Shaked Farkash"><span class="l1" aria-hidden="true">SHAKED</span><span class="l2" aria-hidden="true">FARKASH</span></h1>
+          <p class="sub">2D Animation</p>
+        </div>
+        <img class="hero-art" src="images/character-lineup.jpg" alt="Lineup of five cartoon characters" width="1600" height="902">
+      </div>
+    </section>
+
+    <!-- About sheet -->
+    <section class="about-sheet" aria-labelledby="about-title">
+      <p class="label" id="about-title">About me!</p>
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="hi display">Hi!</p>
           <p>Animation student at Sapir College, Israel. Strongest at comedy timing and character acting.</p>
           <p>I take situations from real life and give them a comic point of view.</p>
-          <p class="muted">Also: character design and copywriting.</p>
+          <!-- TODO: add email and links in docs/my-content.md, then fill in here. -->
+          <p class="contact-line">Email: <a href="mailto:EMAIL_HERE">[EMAIL]</a></p>
         </div>
+        <div class="photo-wrap">
+          <svg class="arrow-doodle" viewBox="0 0 90 70" aria-hidden="true"><path d="M4 8 C 30 -2, 60 6, 80 34 M62 32 L 82 36 L 76 16" fill="none" stroke="#38383a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <!-- Placeholder: replace with <img class="photo" src="images/me.jpg" alt="Shaked Farkash"> when you have a picture -->
+          <div class="photo display" aria-hidden="true">SF</div>
+        </div>
+      </div>
 
-        <h2 class="display tools-title">I work in</h2>
-        <ul class="tools">
-          <li class="tool"><div class="badge" aria-hidden="true">TB</div><span>Toon Boom Harmony</span></li>
-          <li class="tool"><div class="badge" aria-hidden="true">Ae</div><span>After Effects</span></li>
-          <li class="tool"><div class="badge" aria-hidden="true">Ps</div><span>Photoshop</span></li>
-          <li class="tool"><div class="badge" aria-hidden="true">Pr</div><span>Premiere Pro</span></li>
-        </ul>
+      <div class="cols">
+        <div>
+          <h2 class="display">Education</h2>
+          <p>Currently studying Animation at Sapir College.</p>
+          <h2 class="display" style="margin-top:22px">Skills</h2>
+          <ul class="skills">
+            <li>Comedy timing</li>
+            <li>Character acting</li>
+            <li>Character design</li>
+            <li>Copywriting</li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="display">Software</h2>
+          <ul class="tools">
+            <li class="tool"><div class="badge" aria-hidden="true">TB</div><span>Toon Boom Harmony</span></li>
+            <li class="tool"><div class="badge" aria-hidden="true">Ae</div><span>After Effects</span></li>
+            <li class="tool"><div class="badge" aria-hidden="true">Ps</div><span>Photoshop</span></li>
+            <li class="tool"><div class="badge" aria-hidden="true">Pr</div><span>Premiere Pro</span></li>
+          </ul>
+        </div>
+      </div>
 
-        <p class="cta"><a class="btn" href="work.html">See my work →</a></p>
-      </section>
-    </div>
+      <p class="cta"><a class="btn" href="work.html">See my work →</a></p>
+    </section>
   </main>
 
   <footer class="site-footer">

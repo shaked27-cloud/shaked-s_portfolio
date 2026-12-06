@@ -1,3 +1,16 @@
+/* ===== Font: Buka Bird =====
+   Drop the font file into the fonts/ folder as buka-bird.ttf (or .otf/.woff/.woff2).
+   Until it is there, the fallback fonts show. */
+@font-face {
+  font-family: "Buka Bird";
+  src: local("Buka Bird"), local("BukaBird"),
+       url("fonts/buka-bird.woff2") format("woff2"),
+       url("fonts/buka-bird.woff") format("woff"),
+       url("fonts/buka-bird.ttf") format("truetype"),
+       url("fonts/buka-bird.otf") format("opentype");
+  font-display: swap;
+}
+
 /* ===== Clean look =====
    Soft paper-white page, graphite text, a little navy + yellow.
    Change colors and fonts in this block. */
@@ -10,13 +23,13 @@
   --navy: #0b2866;
   --blue: #1f4f96;
   --yellow: #f6d34a;
-  --display: "Londrina Solid", Impact, "Arial Black", sans-serif;
-  --body: "Bricolage Grotesque", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --display: "Buka Bird", "Londrina Solid", Impact, "Arial Black", sans-serif;
+  --body: "Buka Bird", "Bricolage Grotesque", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --hand: var(--body);
   --max: 1000px;
 }
 
-* { box-sizing: border-box; }
+* { box-sizing: border-box; font-synthesis: none; }
 html { font-size: 16px; scroll-behavior: smooth; }
 
 body {
@@ -230,13 +243,13 @@ body.theme-dark {
   color: #fff;
 }
 .theme-dark .site-header { background: rgba(11, 40, 102, 0.92); border-bottom: 1px solid rgba(255,255,255,0.18); }
-.theme-dark .site-header .mark { font-family: "Londrina Solid", Impact, sans-serif; font-weight: 900; color: #fff; }
+.theme-dark .site-header .mark { font-family: var(--display); font-weight: 900; color: #fff; }
 .theme-dark .site-header nav a { color: #fff; }
 .theme-dark .site-header nav a:hover { background: rgba(255,255,255,0.18); }
 .theme-dark .site-header nav a[aria-current="page"] { background: #fff; color: var(--navy); }
 .theme-dark .sheet { background: transparent; border: 0; padding: 30px 8px 20px; }
 .theme-dark .home h1 {
-  font-family: "Londrina Solid", Impact, "Arial Black", sans-serif;
+  font-family: var(--display);
   font-weight: 900;
   font-size: clamp(3.6rem, 17vw, 9rem);
   line-height: 0.92;
@@ -251,12 +264,12 @@ body.theme-dark {
 .theme-dark .rule { background: #fff; }
 .theme-dark .muted { color: rgba(255,255,255,0.7); }
 .theme-dark .tools-title {
-  font-family: "Londrina Solid", Impact, sans-serif;
+  font-family: var(--display);
   font-weight: 900;
   color: #fff;
   font-size: 2.4rem;
 }
-.theme-dark .badge { background: #fff; color: var(--navy); font-family: "Londrina Solid", Impact, sans-serif; font-weight: 900; }
+.theme-dark .badge { background: #fff; color: var(--navy); font-family: var(--display); font-weight: 900; }
 .theme-dark .tool:nth-child(even) .badge { background: #cfe0f7; }
 .theme-dark .btn { background: #fff; color: var(--navy); }
 .theme-dark .btn:hover { background: #cfe0f7; filter: none; }
@@ -280,6 +293,99 @@ body.theme-dark {
 .theme-dark.contact-page .contact h1 { font-size: 4.5rem; letter-spacing: 0.01em; margin-bottom: 18px; }
 .theme-dark .contact p { font-size: 1.2rem; }
 .theme-dark .contact a { color: #fff; font-weight: 700; }
+
+/* ===== Landing page: banner + rounded white "About me" sheet ===== */
+.hero {
+  position: relative;
+  padding: 40px 16px 110px;
+  background:
+    radial-gradient(180px 60px at 12% 22%, rgba(255,255,255,0.55), transparent 70%),
+    radial-gradient(240px 70px at 82% 14%, rgba(255,255,255,0.45), transparent 70%),
+    radial-gradient(200px 60px at 60% 70%, rgba(255,255,255,0.30), transparent 70%),
+    linear-gradient(180deg, #a9cbf3 0%, #5f94d6 55%, #1f4f96 100%);
+  border-radius: 0 0 40px 40px;
+}
+.hero-inner {
+  max-width: var(--max);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+.title-card {
+  background: rgba(255,255,255,0.94);
+  border-radius: 28px;
+  padding: 22px 34px 18px;
+  text-align: left;
+  box-shadow: 0 10px 30px rgba(11, 40, 102, 0.25);
+}
+.title-card h1 { margin: 0; font-size: clamp(3.2rem, 11vw, 5.6rem); line-height: 0.95; }
+.theme-dark .title-card .l1 { color: var(--navy); display: block; }
+.theme-dark .title-card .l2 { color: #2b86c9; display: block; }
+.title-card .sub { margin: 8px 0 0; color: var(--navy); font-size: 1.1rem; }
+.hero-art {
+  width: min(380px, 100%);
+  height: auto;
+  border-radius: 24px;
+  background: #fff;
+  border: 4px solid #fff;
+  box-shadow: 0 10px 30px rgba(11, 40, 102, 0.3);
+}
+
+.about-sheet {
+  position: relative;
+  max-width: var(--max);
+  margin: -70px auto 0;
+  padding: 34px 40px 44px;
+  background: #fff;
+  color: #1c2a50;
+  border-radius: 40px 40px 0 0;
+  text-align: left;
+}
+.about-sheet a { color: var(--navy); }
+.about-sheet .label { margin: 0 0 14px; font-style: italic; color: #7c8399; font-size: 1rem; }
+.theme-dark .about-sheet .display { color: var(--navy); }
+.about-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 30px; align-items: center; }
+.hi { font-size: 3rem; margin: 0 0 6px; line-height: 1; }
+.about-text p { margin: 0 0 10px; font-size: 1.05rem; }
+.contact-line { margin-top: 16px; font-size: 1.05rem; }
+.photo-wrap { position: relative; justify-self: center; }
+.photo {
+  width: min(260px, 60vw);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at 35% 30%, #5f94d6, #0b2866);
+  color: #fff;
+  font-size: 4rem;
+  border: 5px solid #fff;
+  box-shadow: 0 8px 24px rgba(11, 40, 102, 0.25);
+}
+.arrow-doodle { position: absolute; left: -92px; top: -34px; width: 90px; height: 70px; }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 34px; }
+.about-sheet h2 { margin: 0 0 8px; font-size: 2.2rem; }
+.about-sheet .tools { justify-content: flex-start; gap: 12px 14px; }
+.about-sheet .tool { width: 92px; text-align: center; }
+.about-sheet .badge { width: 66px; height: 66px; border-radius: 16px; font-size: 1.6rem; background: var(--navy); color: #fff; }
+.about-sheet .tool:nth-child(even) .badge { background: #2b86c9; }
+.theme-dark .about-sheet .tool span { color: #1c2a50; font-size: 0.8rem; }
+.skills { margin: 0; padding-left: 1.2rem; font-size: 1.05rem; }
+.about-sheet .cta { margin-top: 30px; text-align: center; }
+.theme-dark .about-sheet .btn { background: var(--navy); color: #fff; }
+.theme-dark .about-sheet .btn:hover { background: #2b86c9; }
+
+@media (max-width: 700px) {
+  .hero { padding: 28px 12px 90px; }
+  .title-card { padding: 18px 22px 14px; }
+  .about-sheet { padding: 28px 20px 36px; margin-top: -60px; }
+  .about-grid, .cols { grid-template-columns: 1fr; }
+  .photo-wrap { order: -1; }
+  .arrow-doodle { display: none; }
+  .hi { font-size: 2.4rem; }
+}
 
 /* ===== Splash screen (home page only): portfolio blue + white ===== */
 #splash { display: none; }
@@ -312,7 +418,7 @@ html.splash-on body { overflow: hidden; }
 
 .splash-name {
   margin: 0;
-  font-family: "Londrina Solid", Impact, "Arial Black", sans-serif;
+  font-family: var(--display);
   font-weight: 900;
   font-size: clamp(3.8rem, 22vw, 10.5rem);
   line-height: 0.92;
