@@ -275,3 +275,82 @@ html.work { scroll-snap-type: y proximity; }
   .taped::before, .taped::after { width: 56px; height: 20px; top: -11px; }
   .site-header .mark { display: none; }
 }
+
+/* ===== Splash screen (home page only) ===== */
+#splash { display: none; }
+html.splash-on #splash {
+  display: grid;
+  place-items: center;
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background:
+    radial-gradient(900px 500px at 50% 40%, #1d1d21, #0b0b0d 70%);
+  color: #fff;
+  cursor: pointer;
+  transition: opacity 0.6s ease, visibility 0.6s;
+}
+html.splash-on #splash.out { opacity: 0; visibility: hidden; }
+html.splash-on body { overflow: hidden; }
+
+.splash-inner { width: min(960px, 94vw); text-align: center; }
+.splash-labels {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 10px 8px;
+  font-family: var(--hand);
+  font-size: 0.8rem;
+  letter-spacing: 0.18em;
+  color: #e9e6dc;
+}
+.splash-box { position: relative; padding: 38px 20px 44px; }
+.splash-art { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.splash-art .frame { stroke-dasharray: 3200; stroke-dashoffset: 3200; animation: draw 1.1s ease-out 0.1s forwards; }
+.splash-art .scratches { opacity: 0; animation: fade 0.4s ease 1.5s forwards; }
+
+.splash-name {
+  position: relative;
+  margin: 0;
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: clamp(3.4rem, 15vw, 9rem);
+  line-height: 0.98;
+  color: var(--yellow);
+  -webkit-text-stroke: 3px var(--yellow);
+  paint-order: stroke fill;
+  letter-spacing: 0.02em;
+  filter: url(#rough);
+}
+.splash-name .line { display: block; white-space: nowrap; }
+.splash-name .l {
+  display: inline-block;
+  opacity: 0;
+  transform: rotate(var(--r)) translateY(var(--y));
+  animation: pop 0.4s steps(4) calc(0.25s + var(--i) * 0.09s) forwards;
+}
+
+.splash-enter {
+  margin-top: 18px;
+  padding: 8px 28px;
+  font-family: var(--hand);
+  font-size: 1.2rem;
+  color: #fff;
+  background: transparent;
+  border: 2px solid #fff;
+  border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+  cursor: pointer;
+  opacity: 0;
+  animation: fade 0.5s ease 1.9s forwards;
+}
+.splash-enter:hover, .splash-enter:focus-visible { background: var(--yellow); color: #111; border-color: var(--yellow); }
+
+@keyframes draw { to { stroke-dashoffset: 0; } }
+@keyframes fade { to { opacity: 1; } }
+@keyframes pop {
+  0%   { opacity: 0; transform: rotate(calc(var(--r) * 3)) translateY(calc(var(--y) - 24px)) scale(1.5); }
+  100% { opacity: 1; transform: rotate(var(--r)) translateY(var(--y)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .splash-art .frame, .splash-art .scratches, .splash-name .l, .splash-enter { animation-duration: 0.01s; animation-delay: 0s; }
+}

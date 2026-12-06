@@ -5,12 +5,47 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Shaked Farkash – 2D Animator</title>
   <meta name="description" content="Shaked Farkash, 2D animator and animation student at Sapir College.">
+  <script>
+    // Decide before the page paints, so there is no flash.
+    try { if (!sessionStorage.getItem('splashSeen')) document.documentElement.classList.add('splash-on'); } catch (e) {}
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sedgwick+Ave+Display&family=Patrick+Hand&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+  <!-- Splash screen: shows once per visit, click or wait to enter -->
+  <div id="splash" role="dialog" aria-label="Welcome">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <filter id="rough" x="-5%" y="-5%" width="110%" height="110%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" seed="4" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="7"/>
+      </filter>
+    </svg>
+    <div class="splash-inner">
+      <div class="splash-labels"><span>2D ANIMATOR</span><span>PORTFOLIO</span></div>
+      <div class="splash-box">
+        <svg class="splash-art" viewBox="0 0 1000 400" preserveAspectRatio="none" aria-hidden="true">
+          <path class="frame" d="M8 14 L 330 6 L 700 12 L 992 8 L 986 200 L 994 392 L 640 386 L 300 394 L 10 390 L 14 210 Z" fill="none" stroke="#f6d34a" stroke-width="4" vector-effect="non-scaling-stroke" stroke-linejoin="round"/>
+          <g class="scratches" stroke="#fff" stroke-linecap="round" fill="none" vector-effect="non-scaling-stroke">
+            <path d="M40 70 L 210 52" stroke-width="5" vector-effect="non-scaling-stroke"/>
+            <path d="M610 118 L 700 112 L 790 122" stroke-width="3" vector-effect="non-scaling-stroke"/>
+            <path d="M120 300 L 330 288" stroke-width="4" vector-effect="non-scaling-stroke"/>
+            <path d="M560 330 L 780 316 L 940 322" stroke-width="6" vector-effect="non-scaling-stroke"/>
+            <path d="M880 60 L 950 48" stroke-width="3" vector-effect="non-scaling-stroke"/>
+            <path d="M380 180 L 440 170" stroke-width="3" vector-effect="non-scaling-stroke"/>
+          </g>
+        </svg>
+        <h1 class="splash-name" aria-label="Shaked Farkash">
+          <span class="line" aria-hidden="true"><span class="l" style="--i:0;--r:-2deg;--y:-3px">S</span><span class="l" style="--i:1;--r:2deg;--y:-6px">H</span><span class="l" style="--i:2;--r:-6deg;--y:6px">A</span><span class="l" style="--i:3;--r:-6deg;--y:0px">K</span><span class="l" style="--i:4;--r:4deg;--y:-6px">E</span><span class="l" style="--i:5;--r:4deg;--y:-3px">D</span></span>
+          <span class="line" aria-hidden="true"><span class="l" style="--i:6;--r:-6deg;--y:-6px">F</span><span class="l" style="--i:7;--r:2deg;--y:3px">A</span><span class="l" style="--i:8;--r:-6deg;--y:-3px">R</span><span class="l" style="--i:9;--r:-6deg;--y:6px">K</span><span class="l" style="--i:10;--r:2deg;--y:-6px">A</span><span class="l" style="--i:11;--r:4deg;--y:-6px">S</span><span class="l" style="--i:12;--r:-4deg;--y:6px">H</span></span>
+        </h1>
+      </div>
+      <button type="button" class="splash-enter" id="splash-enter">Enter →</button>
+    </div>
+  </div>
   <header class="site-header">
     <a class="mark" href="index.html">Shaked Farkash</a>
     <nav aria-label="Main">
@@ -49,5 +84,6 @@
     <p>© Shaked Farkash</p>
   </footer>
 
+  <script src="splash.js" defer></script>
 </body>
 </html>
