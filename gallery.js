@@ -13,7 +13,8 @@
   function buildShapes() {
     track.innerHTML = '';
     track.style.width = gallery.scrollWidth + 'px';
-    if (window.fillShapes) window.fillShapes(track, total * 4);
+    track.setAttribute('data-avoid', 'band');
+    if (window.fillShapes) window.fillShapes(track, total * 3);
   }
   buildShapes();
 
