@@ -224,6 +224,44 @@ html.work { scroll-snap-type: y proximity; }
   .site-header .mark { display: none; }
 }
 
+/* ===== Home page in the splash style (navy + white) ===== */
+body.home-page {
+  background: radial-gradient(1000px 700px at 50% 20%, #163c7c, #0b2866 70%) fixed;
+  color: #fff;
+}
+.home-page .site-header { background: rgba(11, 40, 102, 0.92); border-bottom: 1px solid rgba(255,255,255,0.18); }
+.home-page .site-header .mark { font-family: "Londrina Solid", Impact, sans-serif; font-weight: 900; color: #fff; }
+.home-page .site-header nav a { color: #fff; }
+.home-page .site-header nav a:hover { background: rgba(255,255,255,0.18); }
+.home-page .site-header nav a[aria-current="page"] { background: #fff; color: var(--navy); }
+.home-page .sheet { background: transparent; border: 0; padding: 30px 8px 20px; }
+.home-page .home h1 {
+  font-family: "Londrina Solid", Impact, "Arial Black", sans-serif;
+  font-weight: 900;
+  font-size: clamp(3.6rem, 17vw, 9rem);
+  line-height: 0.92;
+  color: #fff;
+  -webkit-text-stroke: 2px #fff;
+  paint-order: stroke fill;
+  margin-bottom: 14px;
+}
+.home-page h1 .line { display: block; white-space: nowrap; }
+.home-page h1 .l { display: inline-block; transform: rotate(var(--r)) translateY(var(--y)); }
+.home-page .role { color: #fff; font-weight: 700; letter-spacing: 0.22em; font-size: 0.9rem; margin: 10px 0 18px; }
+.home-page .rule { background: #fff; }
+.home-page .muted { color: rgba(255,255,255,0.7); }
+.home-page .tools-title {
+  font-family: "Londrina Solid", Impact, sans-serif;
+  font-weight: 900;
+  color: #fff;
+  font-size: 2.4rem;
+}
+.home-page .badge { background: #fff; color: var(--navy); font-family: "Londrina Solid", Impact, sans-serif; font-weight: 900; }
+.home-page .tool:nth-child(even) .badge { background: #cfe0f7; }
+.home-page .btn { background: #fff; color: var(--navy); }
+.home-page .btn:hover { background: #cfe0f7; filter: none; }
+.home-page .site-footer { color: rgba(255,255,255,0.7); }
+
 /* ===== Splash screen (home page only): portfolio blue + white ===== */
 #splash { display: none; }
 html.splash-on #splash {
