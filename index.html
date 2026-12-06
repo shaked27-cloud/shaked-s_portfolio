@@ -4,111 +4,50 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Shaked Farkash – 2D Animator</title>
-  <meta name="description" content="Portfolio of Shaked Farkash, 2D animator and animation student at Sapir College.">
+  <meta name="description" content="Shaked Farkash, 2D animator and animation student at Sapir College.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Caveat+Brush&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sedgwick+Ave+Display&family=Patrick+Hand&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
   <header class="site-header">
-    <div class="wrap header-row">
-      <div>
-        <h1>Shaked Farkash</h1>
-        <p class="role">2D animator</p>
-      </div>
-      <nav aria-label="Main">
-        <a href="#work">Work</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </div>
+    <a class="mark" href="index.html">Shaked Farkash</a>
+    <nav aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="work.html">My work</a>
+      <a href="contact.html">Contact</a>
+    </nav>
   </header>
 
-  <main>
+  <main class="home">
+    <div class="wrap">
+      <section class="sheet">
+        <h1 class="display"><span class="hl">Shaked Farkash</span></h1>
+        <p class="role">2D animator</p>
+        <svg class="scribble" viewBox="0 0 320 18" preserveAspectRatio="none" aria-hidden="true"><path d="M3 11 C 30 2, 50 17, 80 9 S 130 3, 160 10 S 215 16, 245 8 S 300 5, 317 11" fill="none" stroke="#0b2866" stroke-width="3.5" stroke-linecap="round"/></svg>
+        <div class="about">
+          <p>Animation student at Sapir College, Israel. Strongest at comedy timing and character acting.</p>
+          <p>I take situations from real life and give them a comic point of view.</p>
+          <p class="muted">Also: character design and copywriting.</p>
+        </div>
 
-    <!-- FEATURED PIECE -->
-    <section id="work" class="featured">
-      <div class="video-frame">
-        <!-- Click-to-load YouTube player: script.js swaps this button for the real player on click.
-             To change the video, replace the ID zZpRrdifhgg in data-video-id and in the image address. -->
-        <button class="video-poster" type="button" data-video-id="zZpRrdifhgg"
-                aria-label="Play Puss in Boots – The Shrocks (fan animation)"
-                style="background-image:url('https://i.ytimg.com/vi/zZpRrdifhgg/hqdefault.jpg')">
-          <span class="play-icon" aria-hidden="true"></span>
-        </button>
-        <noscript><a href="https://youtu.be/zZpRrdifhgg">Watch on YouTube</a></noscript>
-      </div>
-      <div class="wrap featured-text">
-        <h2>Puss in Boots – The Shrocks</h2>
-        <p class="tag">Fan animation · Puss in Boots and Shrek are DreamWorks characters, not mine</p>
-        <p>Animated entirely by me. Under a minute, one scene.</p>
-        <p class="watch-link"><a href="https://youtu.be/zZpRrdifhgg" target="_blank" rel="noopener">Not playing? Watch on YouTube</a></p>
-        <p class="tools">Toon Boom Harmony · After Effects · Photoshop · Premiere Pro</p>
-      </div>
-    </section>
+        <h2 class="display tools-title">I work in</h2>
+        <ul class="tools">
+          <li class="tool"><div class="badge" aria-hidden="true">TB</div><span>Toon Boom Harmony</span></li>
+          <li class="tool"><div class="badge" aria-hidden="true">Ae</div><span>After Effects</span></li>
+          <li class="tool"><div class="badge" aria-hidden="true">Ps</div><span>Photoshop</span></li>
+          <li class="tool"><div class="badge" aria-hidden="true">Pr</div><span>Premiere Pro</span></li>
+        </ul>
 
-    <!-- MORE WORK: short clips and drawings. Videos load only when played (preload="none"). -->
-    <section id="more-work" class="wrap">
-      <h2>More work</h2>
-      <div class="cards">
-        <figure class="card">
-          <video controls playsinline preload="none" poster="images/lip-sync-test-poster.jpg">
-            <source src="videos/lip-sync-test.mp4" type="video/mp4">
-          </video>
-          <figcaption>Lip-sync test</figcaption>
-        </figure>
-        <figure class="card">
-          <video controls playsinline preload="none" poster="images/shawarma-poster.jpg">
-            <source src="videos/shawarma.mp4" type="video/mp4">
-          </video>
-          <figcaption>Shawarma</figcaption>
-        </figure>
-        <figure class="card">
-          <video controls playsinline preload="none" poster="images/dialogue-test-poster.jpg">
-            <source src="videos/dialogue-test.mp4" type="video/mp4">
-          </video>
-          <figcaption>Dialogue test</figcaption>
-        </figure>
-      </div>
-
-      <h2>Character design</h2>
-      <div class="cards two">
-        <figure class="card">
-          <img src="images/character-lineup.jpg" alt="Lineup of five cartoon characters" loading="lazy" width="1600" height="902">
-          <figcaption>Character lineup</figcaption>
-        </figure>
-        <figure class="card">
-          <img src="images/face-sketches.jpg" alt="Pencil sketches of character heads" loading="lazy" width="1600" height="1200">
-          <figcaption>Head sketches</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- ABOUT -->
-    <section id="about" class="wrap about">
-      <h2>About</h2>
-      <p>Animation student at Sapir College, Israel. Strongest at comedy timing and character acting.</p>
-      <p>I take situations from real life and give them a comic point of view.</p>
-      <p class="muted">Also: character design and copywriting.</p>
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact" class="wrap contact">
-      <h2>Contact</h2>
-      <!-- TODO: add email, links and CV in docs/my-content.md, then fill in here. -->
-      <p><a href="mailto:EMAIL_HERE">[EMAIL]</a></p>
-    </section>
-
+        <p class="cta"><a class="btn" href="work.html">See my work →</a></p>
+      </section>
+    </div>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap">
-      <p>Luka Studio · Shaked Farkash</p>
-    </div>
+    <p>© Shaked Farkash</p>
   </footer>
 
-  <script src="script.js" defer></script>
 </body>
 </html>
