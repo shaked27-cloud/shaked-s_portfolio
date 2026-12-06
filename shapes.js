@@ -1,8 +1,8 @@
 // Scatters random geometric shapes (half circles, quarter circles, drops...) in the site's palette.
 // Any element with data-shapes="N" gets N random shapes.
 (function () {
-  var COLORS = ['#df623e', '#edbb45', '#edbb45', '#df623e', '#0d0d0d'];
-  var SOFT = ['#df623e', '#edbb45', '#edbb45'];   // page background: no black, so text stays easy to read
+  var COLORS = ['#fdc23e', '#c4dae3', '#fdc23e', '#13212a', '#000000'];
+  var SOFT = ['#fdc23e', '#c4dae3', '#fdc23e', '#c4dae3'];   // page background: light colors only, so text stays easy to read
   var TYPES = ['semi', 'quarter', 'drop', 'circle', 'leaf'];
   function r(a, b) { return a + Math.random() * (b - a); }
   function pick(a) { return a[Math.floor(Math.random() * a.length)]; }
@@ -34,11 +34,11 @@
       var d = make(pick(TYPES), s, soft);
       var x, y, tries = 0;
       do {
-        x = r(-3, 97); y = r(-3, 97); tries++;
+        x = r(-3, 97); y = (mode === 'band') ? r(-12, 98) : r(-3, 97); tries++;
       } while (mode !== null && tries < 40 && (
-        (mode === ''      && x > 4  && x < 78 && y > 24 && y < 66) ||
+        (mode === ''      && x > 0  && x < 84 && y > 14 && y < 76) ||
         (mode === 'sides' && x > 14 && x < 76) ||
-        (mode === 'band'  && y > 18 && y < 80)));
+        (mode === 'band'  && y > 0  && y < 86)));
       d.style.left = x + '%';
       d.style.top = y + '%';
       box.appendChild(d);
