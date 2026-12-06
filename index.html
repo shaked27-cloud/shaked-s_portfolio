@@ -14,10 +14,12 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Londrina+Solid:wght@900&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
-<body class="theme-dark">
+<body>
+  <div class="shapes" data-shapes="14" aria-hidden="true"></div>
 
   <!-- Splash screen: shows once per visit, click or wait to enter -->
   <div id="splash" role="dialog" aria-label="Welcome">
+    <div class="shapes" data-shapes="12" data-avoid aria-hidden="true"></div>
     <div class="splash-inner">
       <div class="splash-labels"><span>2D ANIMATOR</span><span>PORTFOLIO</span></div>
       <div class="splash-box">
@@ -63,7 +65,7 @@
           <p class="contact-line">Email: <a href="mailto:EMAIL_HERE">[EMAIL]</a></p>
         </div>
         <div class="photo-wrap">
-          <svg class="arrow-doodle" viewBox="0 0 90 70" aria-hidden="true"><path d="M4 8 C 30 -2, 60 6, 80 34 M62 32 L 82 36 L 76 16" fill="none" stroke="#38383a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <svg class="arrow-doodle" viewBox="0 0 90 70" aria-hidden="true"><path d="M4 8 C 30 -2, 60 6, 80 34 M62 32 L 82 36 L 76 16" fill="none" stroke="#0d0d0d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <!-- Placeholder: replace with <img class="photo" src="images/me.jpg" alt="Shaked Farkash"> when you have a picture -->
           <div class="photo display" aria-hidden="true">SF</div>
         </div>
@@ -100,6 +102,7 @@
     <p>© Shaked Farkash</p>
   </footer>
 
+  <script src="shapes.js"></script>
   <script src="splash.js" defer></script>
 </body>
 </html>

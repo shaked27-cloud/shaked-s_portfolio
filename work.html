@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Londrina+Solid:wght@900&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
-<body class="theme-dark">
+<body>
   <header class="site-header">
     <a class="mark" href="index.html">Shaked Farkash</a>
     <nav aria-label="Main">
@@ -19,89 +19,77 @@
       <a href="contact.html">Contact</a>
     </nav>
   </header>
-
   <main>
+    <div class="gallery-wrap">
+      <h1 class="display gallery-title">My work</h1>
+      <p class="gallery-sub">Scroll sideways, left to right</p>
 
-    <!-- Page 1: featured piece. Click-to-load YouTube player (script.js).
-         To change the video, replace the ID zZpRrdifhgg in data-video-id and in the image address. -->
-    <section class="page-sheet" aria-label="Puss in Boots – The Shrocks">
-      <div class="wrap"><div class="sheet">
-        <h2 class="display"><span class="hl">Puss in Boots - The Shrocks</span></h2>
-        <p class="tag">Fan animation - Puss in Boots and Shrek are DreamWorks characters, not mine</p>
-        <div class="taped">
-          <div class="video-frame">
+      <div class="gallery" id="gallery" tabindex="0" role="region" aria-label="Projects. Scroll sideways to browse.">
+        <div class="track-shapes" aria-hidden="true"></div>
+      <article class="panel" style="--chip:var(--orange);--chip-ink:var(--ink);--tilt:-1.2deg" aria-label="Puss in Boots - The Shrocks">
+        <div class="chip"><span class="num">01</span><h2 class="display">Puss in Boots - The Shrocks</h2></div>
+        <div class="body">
+          <p class="tag">Fan animation - Puss in Boots and Shrek are DreamWorks characters, not mine</p>
+          <!-- Click-to-load YouTube player (script.js). To change the video, replace the ID zZpRrdifhgg
+               in data-video-id and in the image address. -->
+          <div class="media"><div class="video-frame">
             <button class="video-poster" type="button" data-video-id="zZpRrdifhgg"
-                    aria-label="Play Puss in Boots – The Shrocks (fan animation)"
+                    aria-label="Play Puss in Boots - The Shrocks (fan animation)"
                     style="background-image:url('https://i.ytimg.com/vi/zZpRrdifhgg/hqdefault.jpg')">
               <span class="play-icon" aria-hidden="true"></span>
             </button>
             <noscript><a href="https://youtu.be/zZpRrdifhgg">Watch on YouTube</a></noscript>
-          </div>
+          </div></div>
+          <p class="caption">Animated entirely by me. Under a minute, one scene.</p>
+          <p class="small"><a href="https://youtu.be/zZpRrdifhgg" target="_blank" rel="noopener">Not playing? Watch on YouTube</a></p>
         </div>
-        <p class="caption">Animated entirely by me. Under a minute, one scene.</p>
-        <p class="small"><a href="https://youtu.be/zZpRrdifhgg" target="_blank" rel="noopener">Not playing? Watch on YouTube</a></p>
-        <p class="hint">scroll down for more <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4 C 17 14, 23 20, 20 34 M11 26 L20 35 L29 26" fill="none" stroke="#38383a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></p>
-      </div></div>
-    </section>
-
-    <section class="page-sheet" aria-label="Lip-sync test">
-      <div class="wrap"><div class="sheet">
-        <h2 class="display"><span class="hl">Lip-sync test</span></h2>
-        <div class="taped">
-          <video controls playsinline preload="none" poster="images/lip-sync-test-poster.jpg">
-            <source src="videos/lip-sync-test.mp4" type="video/mp4">
-          </video>
+      </article>
+      <article class="panel" style="--chip:var(--yellow);--chip-ink:var(--ink);--tilt:0.8deg" aria-label="Lip-sync test">
+        <div class="chip"><span class="num">02</span><h2 class="display">Lip-sync test</h2></div>
+        <div class="body">
+          <div class="media"><video controls playsinline preload="none" poster="images/lip-sync-test-poster.jpg"><source src="videos/lip-sync-test.mp4" type="video/mp4"></video></div>
         </div>
-        <p class="small">Page 2 of 6</p>
-      </div></div>
-    </section>
-
-    <section class="page-sheet" aria-label="Shawarma">
-      <div class="wrap"><div class="sheet">
-        <h2 class="display"><span class="hl">Shawarma</span></h2>
-        <div class="taped">
-          <video controls playsinline preload="none" poster="images/shawarma-poster.jpg">
-            <source src="videos/shawarma.mp4" type="video/mp4">
-          </video>
+      </article>
+      <article class="panel" style="--chip:var(--ink);--chip-ink:#fff;--tilt:-0.6deg" aria-label="Shawarma">
+        <div class="chip"><span class="num">03</span><h2 class="display">Shawarma</h2></div>
+        <div class="body">
+          <div class="media"><video controls playsinline preload="none" poster="images/shawarma-poster.jpg"><source src="videos/shawarma.mp4" type="video/mp4"></video></div>
         </div>
-        <p class="small">Page 3 of 6</p>
-      </div></div>
-    </section>
-
-    <section class="page-sheet" aria-label="Dialogue test">
-      <div class="wrap"><div class="sheet">
-        <h2 class="display"><span class="hl">Dialogue test</span></h2>
-        <div class="taped">
-          <video controls playsinline preload="none" poster="images/dialogue-test-poster.jpg">
-            <source src="videos/dialogue-test.mp4" type="video/mp4">
-          </video>
+      </article>
+      <article class="panel" style="--chip:var(--orange);--chip-ink:var(--ink);--tilt:1.0deg" aria-label="Dialogue test">
+        <div class="chip"><span class="num">04</span><h2 class="display">Dialogue test</h2></div>
+        <div class="body">
+          <div class="media"><video controls playsinline preload="none" poster="images/dialogue-test-poster.jpg"><source src="videos/dialogue-test.mp4" type="video/mp4"></video></div>
         </div>
-        <p class="small">Page 4 of 6</p>
-      </div></div>
-    </section>
+      </article>
+      <article class="panel" style="--chip:var(--yellow);--chip-ink:var(--ink);--tilt:-0.9deg" aria-label="Character lineup">
+        <div class="chip"><span class="num">05</span><h2 class="display">Character lineup</h2></div>
+        <div class="body">
+          <div class="media"><img src="images/character-lineup.jpg" alt="Lineup of five cartoon characters" loading="lazy" width="1600" height="902"></div>
+        </div>
+      </article>
+      <article class="panel" style="--chip:var(--ink);--chip-ink:#fff;--tilt:0.7deg" aria-label="Head sketches">
+        <div class="chip"><span class="num">06</span><h2 class="display">Head sketches</h2></div>
+        <div class="body">
+          <div class="media"><img src="images/face-sketches.jpg" alt="Pencil sketches of character heads" loading="lazy" width="1600" height="1200"></div>
+        </div>
+      </article>
+      </div>
 
-    <section class="page-sheet" aria-label="Character lineup">
-      <div class="wrap"><div class="sheet">
-        <h2 class="display"><span class="hl">Character lineup</span></h2>
-        <div class="taped"><img src="images/character-lineup.jpg" alt="Lineup of five cartoon characters" loading="lazy" width="1600" height="902"></div>
-        <p class="small">Page 5 of 6</p>
-      </div></div>
-    </section>
-
-    <section class="page-sheet" aria-label="Head sketches">
-      <div class="wrap"><div class="sheet">
-        <h2 class="display"><span class="hl">Head sketches</span></h2>
-        <div class="taped"><img src="images/face-sketches.jpg" alt="Pencil sketches of character heads" loading="lazy" width="1600" height="1200"></div>
-        <p class="small">Page 6 of 6</p>
-      </div></div>
-    </section>
-
+      <div class="gallery-controls">
+        <button class="gbtn" id="prev" type="button" aria-label="Previous project"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 4 L7 12 L15 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <span class="counter" id="counter" aria-live="polite">01 / 06</span>
+        <button class="gbtn" id="next" type="button" aria-label="Next project"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 4 L17 12 L9 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+    </div>
   </main>
 
   <footer class="site-footer">
     <p>© Shaked Farkash</p>
   </footer>
 
+  <script src="shapes.js"></script>
+  <script src="gallery.js"></script>
   <script src="script.js" defer></script>
 </body>
 </html>
