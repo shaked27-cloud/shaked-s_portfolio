@@ -1,16 +1,3 @@
-/* ===== Font: Buka Bird =====
-   Drop the font file into the fonts/ folder as buka-bird.ttf (or .otf/.woff/.woff2).
-   Until it is there, the fallback fonts show. */
-@font-face {
-  font-family: "Buka Bird";
-  src: local("Buka Bird"), local("BukaBird"),
-       url("fonts/buka-bird.woff2") format("woff2"),
-       url("fonts/buka-bird.woff") format("woff"),
-       url("fonts/buka-bird.ttf") format("truetype"),
-       url("fonts/buka-bird.otf") format("opentype");
-  font-display: swap;
-}
-
 /* ===== Palette: off-white, black, orange, mustard =====
    Change colors and fonts in this block. */
 :root {
@@ -20,8 +7,8 @@
   --orange: #df623e;
   --yellow: #edbb45;
   --gray: #6a6a6a;
-  --display: "Buka Bird", "Londrina Solid", Impact, "Arial Black", sans-serif;
-  --body: "Buka Bird", "Bricolage Grotesque", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --display: "Chewy", "Londrina Solid", Impact, "Arial Black", sans-serif;
+  --body: "Chewy", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --max: 1000px;
 }
 
